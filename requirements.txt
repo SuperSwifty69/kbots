@@ -1,0 +1,19 @@
+# Core (required) — install all of these
+PyQt6
+flask
+anthropic
+Pillow
+mss
+pyautogui
+pyperclip
+requests
+websocket-client
+numpy
+sounddevice
+
+# Audio transcription — install the one you want to use:
+openai          # OpenAI Whisper API (paid per minute, needs API key from platform.openai.com)
+# openai-whisper  # Local Whisper (free, no API key, needs Python 3.12 — NOT 3.13)
+
+# Install command:
+# pip install PyQt6 flask anthropic Pillow mss pyautogui pyperclip requests websocket-client numpy sounddevice openai
